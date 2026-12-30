@@ -1,31 +1,47 @@
 # Cursor Crosshair
 
-Client-side Fabric mod for Minecraft 26.3.
+A client-side Fabric mod by **JacobStar**. Hold **Left Alt** to move the crosshair around the screen while keeping the camera still. Point at a block to place, break or interact with it, or click a hotbar slot to select it.
 
-Hold the configured key while playing to unlock the crosshair without showing the operating-system cursor. The camera stays still and Minecraft's own crosshair follows the mouse. Normal attack/use/pick actions target the block or entity under that crosshair. Left-clicking a hotbar slot selects it.
+[Download on Modrinth](https://modrinth.com/mod/cursor-crosshair) · [Release history](https://modrinth.com/mod/cursor-crosshair/versions)
 
-While free-crosshair mode is active, click the middle mouse button to use Minecraft's normal pick-block action. Hold it to look around with normal camera controls. The crosshair stays fixed at its last screen position and continues from that position when the middle button is released.
+## Installation
 
-The mod also renders vanilla Minecraft's crosshair at subpixel coordinates while free-crosshair mode is inactive. Both crosshair modes use the same precise center, so switching modes does not cause a horizontal or vertical jump.
+Choose the 1.4 JAR for your Minecraft version and put it in the instance's `mods` folder. Install only one Cursor Crosshair JAR at a time. All builds require Java 25.
 
-The default key is Left Alt. It can be changed under Options > Controls > Key Binds > Cursor Crosshair.
+| Minecraft | Fabric Loader | Source folder |
+| --- | --- | --- |
+| 26.2 | 0.19.3 or later | MC-26.2 |
+| 26.3 | 0.20.1 or later | MC-26.3 |
+| 26.4 and 26.4.1 | 0.20.1 or later | MC-26.4x |
+
+## Controls
+
+| Action | Default input |
+| --- | --- |
+| Move the crosshair | Hold Left Alt and move the mouse |
+| Select a hotbar slot | Left-click the slot while holding Left Alt |
+| Pick the targeted block | Tap the middle mouse button while holding Left Alt |
+| Look around while keeping the crosshair in place | Hold the middle mouse button while holding Left Alt |
+
+Change the activation key under **Options → Controls → Key Binds → Cursor Crosshair**. When you release the activation key, the crosshair returns to the precise center of the screen.
 
 ## Compatibility
 
-- Accurate Block Placement Reborn uses the movable crosshair's current target for repeated placement.
-- Axiom's Infinite Reach follows the movable crosshair and preserves Axiom's own reach handling and restrictions.
-- Axiom's Bulldozer follows the movable crosshair during continuous instant breaking.
-- Axiom's Fast Place follows the movable crosshair during continuous placement.
-- Axiom's Angel Placement uses the movable crosshair for placement and its preview.
-- Axiom's Replace Mode follows the movable crosshair during continuous replacement.
-- Cursor Crosshair does not change either mod's key bindings.
+Axiom and Accurate Block Placement Reborn are optional. Cursor Crosshair integrates with Axiom's Fast Place, Infinite Reach, Bulldozer, Angel Placement and Replace Mode. If Axiom's context menu uses the same key, the menu takes priority. Assign separate keys to use both features.
 
-## Build
+## Update notifications
 
-Install JDK 25, then run:
+When the title screen opens, the mod checks the public Modrinth API for newer stable Fabric releases for your exact Minecraft version. **Update** opens the release page. **X** closes the notice for the current session. **Don't show this again** hides that version until a newer one is available. The preference is stored in `config/cursor-crosshair-dismissed.txt`.
 
-```powershell
-.\gradlew.bat build
-```
+## Build from source
 
-The mod jar is written to `build/libs` and does not require Fabric API.
+Install JDK 25. In the repository, open the source folder for your Minecraft version. If you downloaded a single source archive, open its extracted folder. Run the command from the directory containing `build.gradle`.
+
+- Windows PowerShell — `.\gradlew.bat build`
+- Linux or macOS — `sh gradlew build`
+
+The first build downloads dependencies. The installable file is `build-release-ui/libs/cursor-crosshair-1.4.jar`.
+
+## License
+
+Cursor Crosshair is licensed under the [GNU General Public License v3.0 only](LICENSE).

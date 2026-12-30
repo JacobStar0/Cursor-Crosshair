@@ -1,0 +1,26 @@
+{
+	"required": true,
+	"package": "dev.JacobStar.cursorcrosshair.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"compat.AxiomAngelPlacementMixin",
+		"compat.AxiomKeybindMixin",
+		"compat.AxiomBulldozerMixin",
+		"compat.AxiomFastPlaceMixin",
+		"compat.AxiomGeneralGameFeaturesMixin",
+		"compat.AxiomReplaceModeMixin",
+		"HudMixin",
+		"GuiMixin",
+		"ScreenNoticeMixin",
+		"TitleUpdateMixin",
+		"MinecraftMixin",
+		"MouseHandlerMixin",
+		"OptionsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

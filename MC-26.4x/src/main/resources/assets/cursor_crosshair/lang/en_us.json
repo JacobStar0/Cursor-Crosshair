@@ -1,0 +1,10 @@
+{
+	"cursor_crosshair.notice.conflict": "Axiom key conflict",
+	"cursor_crosshair.notice.change_key": "Resolve the shared key binding in Controls.",
+	"cursor_crosshair.notice.open": "Update",
+	"cursor_crosshair.notice.update": "Update available on Modrinth",
+	"cursor_crosshair.notice.dismiss": "Don't show this again",
+	"key.category.cursor_crosshair.general": "Cursor Crosshair",
+	"key.cursor_crosshair.activate": "Activate free crosshair",
+	"modmenu.descriptionTranslation.cursor_crosshair": "Hold Alt to move Minecraft's crosshair with the mouse and interact from its screen position. Click the middle mouse button to pick a block or hold it to look around without moving the crosshair. Also centers the vanilla crosshair with subpixel precision."
+}
