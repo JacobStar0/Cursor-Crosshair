@@ -41,8 +41,10 @@ public final class ClientNotices {
 		return false;
 	}
 
+	public static boolean visible() { return System.currentTimeMillis() < conflictUntil; }
+
 	public static void render(GuiGraphicsExtractor g) {
-		if (System.currentTimeMillis() >= conflictUntil) return;
+		if (!visible()) return;
 		g.nextStratum();
 		var mc = Minecraft.getInstance();
 		int width = mc.getWindow().getGuiScaledWidth();

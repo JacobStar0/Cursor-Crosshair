@@ -49,7 +49,6 @@ public abstract class HudMixin {
 	@Inject(method = "extractRenderState", at = @At("TAIL"))
 	private void cursorCrosshair$drawCrosshairOnTop(GuiGraphicsExtractor graphics,
 			DeltaTracker deltaTracker, CallbackInfo ci) {
-		if (Minecraft.getInstance().gui.screen() == null) dev.JacobStar.cursorcrosshair.ClientNotices.render(graphics);
 		if (!CursorCrosshairController.isActive()) {
 			return;
 		}
